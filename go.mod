@@ -1,6 +1,6 @@
 module github.com/radiofrance/kubecli
 
-go 1.27.1
+go 1.27.5
 
 require (
 	k8s.io/api v0.37.2
